@@ -1,0 +1,6 @@
+flask
+gspread
+google-auth
+gunicorn
+fuzzywuzzy
+python-Levenshtein

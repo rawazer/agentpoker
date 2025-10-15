@@ -1,0 +1,45 @@
+# === Version control ===
+.git
+.gitignore
+
+# === Python cache / virtual env ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+.env.*
+*.sqlite3
+
+# === Node / JS cache ===
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# === Logs & temp files ===
+*.log
+*.tmp
+*.bak
+
+# === IDE / editor junk ===
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# === System / OS files ===
+Thumbs.db
+
+# === Fly.io / Docker build files ===
+Dockerfile
+fly.toml
+
+# === Secrets / credentials ===
+service_account.json
+
+# === Tests, docs, and misc ===
+tests/
+docs/
+examples/
